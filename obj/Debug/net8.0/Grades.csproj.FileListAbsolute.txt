@@ -1,0 +1,14 @@
+/home/izaya/Desktop/CKY/Grades/bin/Debug/net8.0/Grades
+/home/izaya/Desktop/CKY/Grades/bin/Debug/net8.0/Grades.deps.json
+/home/izaya/Desktop/CKY/Grades/bin/Debug/net8.0/Grades.runtimeconfig.json
+/home/izaya/Desktop/CKY/Grades/bin/Debug/net8.0/Grades.dll
+/home/izaya/Desktop/CKY/Grades/bin/Debug/net8.0/Grades.pdb
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.GeneratedMSBuildEditorConfig.editorconfig
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.AssemblyInfoInputs.cache
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.AssemblyInfo.cs
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.csproj.CoreCompileInputs.cache
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.dll
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/refint/Grades.dll
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.pdb
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/Grades.genruntimeconfig.cache
+/home/izaya/Desktop/CKY/Grades/obj/Debug/net8.0/ref/Grades.dll
